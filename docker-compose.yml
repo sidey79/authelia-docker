@@ -38,7 +38,7 @@ services:
     user: "${AUTHELIA_UID}:${AUTHELIA_GID}"
 
   postgresql:
-    image: docker.io/library/postgres:18.7@sha256:ee424c089b6914364967a22e5a14775073126c4ac9e6b4b2e377d48dfea46f4f
+    image: docker.io/library/postgres:19.0@sha256:d11f64f5fe04413b7d4bf43d18aca59096bc6150926f310ee2b2dea9cfea8ba3
     volumes:
       - ${BASE_STACK_DATA_PATH}/postgresql18:/var/lib/postgresql
       - ${BASE_STACK_DATA_PATH}/secrets:/run/authelia-secrets:ro
